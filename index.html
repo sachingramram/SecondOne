@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LifeOS - Productivity Hub</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+
+<div id="toast"></div>
+
+<div class="container">
+
+<header>
+
+<div class="logo">
+<h1>🚀 LifeOS</h1>
+<p>Your Productivity Hub</p>
+</div>
+
+<div class="header-right">
+<input type="text" id="searchInput" placeholder="Search tasks...">
+<button id="themeBtn">🌙</button>
+</div>
+
+</header>
+
+<section class="card welcome-card">
+<h2>👋 Welcome Back, Developer</h2>
+<p>
+You have completed 4 tasks this week and maintained a 12-day productivity streak.
+Keep building projects, learning new technologies and improving your skills daily.
+</p>
+</section>
+
+<section class="clock-section card">
+<h2 id="clock">00:00:00</h2>
+<p>Stay focused and keep building.</p>
+</section>
+
+<section class="stats">
+
+<div class="stat-card card">
+<h2 id="totalTasks">0</h2>
+<p>Total Tasks</p>
+</div>
+
+<div class="stat-card card">
+<h2 id="completedTasks">0</h2>
+<p>Completed</p>
+</div>
+
+<div class="stat-card card">
+<h2 id="pendingTasks">0</h2>
+<p>Pending</p>
+</div>
+
+<div class="stat-card card">
+<h2 id="completionRate">0%</h2>
+<p>Success Rate</p>
+</div>
+
+<div class="stat-card card">
+<h2>🔥 12</h2>
+<p>Day Streak</p>
+</div>
+
+</section>
+
+<section class="chart-card card">
+<h2>📊 Productivity Analytics</h2>
+<canvas id="taskChart"></canvas>
+</section>
+
+<section class="card">
+<h2>📈 Recent Activity</h2>
+
+<div class="activity-item">
+✅ Portfolio Website Completed
+</div>
+
+<div class="activity-item">
+🚀 React Project Added
+</div>
+
+<div class="activity-item">
+📚 JavaScript Practice Updated
+</div>
+
+<div class="activity-item">
+🎯 Goal Completion Reached 50%
+</div>
+</section>
+
+<section class="task-form card">
+
+<h2>Add New Task</h2>
+
+<div class="form-grid">
+
+<input type="text" id="taskTitle" placeholder="Enter task title">
+
+<select id="priority">
+<option value="Low">Low Priority</option>
+<option value="Medium">Medium Priority</option>
+<option value="High">High Priority</option>
+</select>
+
+<input type="date" id="dueDate">
+
+<button id="addTaskBtn">
+Create Task
+</button>
+
+</div>
+
+</section>
+
+<section class="filters card">
+
+<h2>Filter Tasks</h2>
+
+<div class="filter-buttons">
+
+<button class="filter-btn active" data-filter="all">
+All
+</button>
+
+<button class="filter-btn" data-filter="completed">
+Completed
+</button>
+
+<button class="filter-btn" data-filter="pending">
+Pending
+</button>
+
+<button class="filter-btn" data-filter="high">
+High Priority
+</button>
+
+</div>
+
+</section>
+
+<section class="tasks-container">
+
+<h2>Your Tasks</h2>
+
+<div id="taskList" class="task-list"></div>
+
+</section>
+
+<section class="pomodoro card">
+
+<h2>🍅 Pomodoro Timer</h2>
+
+<div id="timerDisplay">25:00</div>
+
+<div class="timer-buttons">
+<button id="startTimer">Start</button>
+<button id="resetTimer">Reset</button>
+</div>
+
+</section>
+
+<section class="goal card">
+
+<h2>🎯 Daily Goal</h2>
+
+<div class="goal-progress">
+<div id="goalBar"></div>
+</div>
+
+<p id="goalText">
+0% Completed
+</p>
+
+</section>
+
+<section class="quote card">
+
+<h2>Motivation</h2>
+
+<p id="quoteText"></p>
+
+</section>
+
+<section class="data-tools card">
+
+<h2>Backup & Restore</h2>
+
+<div class="tool-buttons">
+
+<button id="exportBtn">
+Export Tasks
+</button>
+
+<button id="importBtn">
+Import Tasks
+</button>
+
+<input type="file" id="fileInput" hidden>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
